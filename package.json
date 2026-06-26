@@ -1,0 +1,32 @@
+{
+  "name": "aratalk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aplicativo web de código aberto para transcrição, tradução em tempo real e estudo de idiomas com inteligência artificial.",
+  "license": "MIT",
+  "homepage": "https://fabio-ara.github.io/AraTalk/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify:reconstruction": "tsc --skipLibCheck --lib ES2020 --module NodeNext --moduleResolution NodeNext --target ES2020 --rootDir src --outDir .tmp/reconstruction src/dev/reconstructionHarness.ts src/lib/reconstruction.ts src/types/transcription.ts && node .tmp/reconstruction/dev/reconstructionHarness.js"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^5.4.0",
+    "@huggingface/transformers": "^3.7.6",
+    "@ionic/react": "^8.5.8",
+    "@soniox/client": "^2.1.1",
+    "ionicons": "^7.4.0",
+    "microsoft-cognitiveservices-speech-sdk": "^1.50.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}

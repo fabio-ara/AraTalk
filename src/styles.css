@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  --bg: #120d09;
+  --panel: #241a12;
+  --line: rgba(124, 93, 54, 0.55);
+  --text: #f5ead8;
+  --muted: #c6b292;
+}
+
+html,
+body,
+#root,
+ion-app,
+ion-content {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(86, 61, 27, 0.22), transparent 42%),
+    var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  --background: transparent;
+}
+
+.landing-shell {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.landing-panel {
+  width: min(100%, 420px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(40, 29, 20, 0.96), rgba(22, 16, 12, 0.98));
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  display: grid;
+  gap: 10px;
+}
+
+.landing-panel strong {
+  font-size: 1.15rem;
+}
+
+.landing-panel p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
